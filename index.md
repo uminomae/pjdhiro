@@ -62,6 +62,10 @@ permalink: /
   </div>
 </div>
 
+**このサイトの更新は終えました。** 2026-11-28 から、新しい記事は [project-design-theory のブログ](https://uminomae.github.io/project-design-theory/blog/)に書いています。プロジェクトデザイン論のサイトは [project-design-theory](https://uminomae.github.io/project-design-theory/) にあります。このサイトの今あるページは、当面そのまま残します。
+
+---
+
 [プロジェクトデザイン]({{ '/project-design/' | relative_url }})に関する体験や知見を共有します。  
 特に、[感情処理]({{ '/emotional-processing/' | relative_url }})の視点で整理していきます。
 

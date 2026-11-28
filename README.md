@@ -1,5 +1,15 @@
 # README
 
+## 更新を終えました
+
+このサイトの更新は終えました。2026-11-28 から、新しい記事は project-design-theory のブログに書いています。
+
+- ブログ：[https://uminomae.github.io/project-design-theory/blog/](https://uminomae.github.io/project-design-theory/blog/)
+- プロジェクトデザイン論のサイト：[https://uminomae.github.io/project-design-theory/](https://uminomae.github.io/project-design-theory/)
+- repo：[uminomae/project-design-theory](https://github.com/uminomae/project-design-theory)
+
+このサイトの今あるページは、当面そのまま残します。
+
 ## about
 
 - Github pages 公開URL  
